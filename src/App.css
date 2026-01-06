@@ -1,0 +1,58 @@
+body, html{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: aliceblue;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  height: 100%;
+  width: 100%;
+}
+
+.container-principal{
+  background-color: aliceblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card-boas-vindas{
+  background-color: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 400px;
+  width: 90%;
+}
+
+h1{
+  color: rgb(37, 176, 176);
+  margin-bottom: 20px;
+
+}
+
+p{
+  color: silver;
+  line-height: 1.6;
+}
+
+.botao-entrar{
+  margin-top: 25px;
+  padding: 12px 30px;
+  background-color:rgb(37, 176, 176) ;
+  border: none;
+  border-radius: 5px;
+  color: rgb(0, 0, 18);
+  font-weight: bold;
+  cursor: pointer;
+
+  transition: background-color 0.3 ease;
+}
+
+.botao-entrar:hover{
+  background-color: rgb(21, 162, 162);
+}
